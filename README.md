@@ -26,7 +26,6 @@
 │   ├── issue-04-edit.md
 │   └── issue-05-search-overdue.md
 ├── .github/
-│   └── ISSUE_TEMPLATE/
-│       └── improvement.md   # あとから Issue を追加するときのテンプレート
-└── scripts/
-    └── create-issues.sh     # gh コマンドで Issue 1〜5 をまとめて作る
+    └── ISSUE_TEMPLATE/
+        └── improvement.md   # あとから Issue を追加するときのテンプレート
+
