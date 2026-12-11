@@ -93,6 +93,45 @@ h1 {
   background: #fee;
 }
 
+.edit-button,
+.save-button,
+.cancel-button {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.edit-button:hover,
+.cancel-button:hover {
+  background: #f0f4ff;
+}
+
+.save-button {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #fff;
+}
+
+.save-button:hover {
+  background: #1d4ed8;
+}
+
+.edit-input {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.edit-input.invalid {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
 .note {
   margin-top: 20px;
   font-size: 13px;
