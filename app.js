@@ -96,9 +96,9 @@ function render() {
     list.appendChild(li);
   });
 
-  // 編集欄があればフォーカスを当てる
+  // 編集欄があればフォーカスを当てる（検索欄などに入力している間は奪わない）
   const editInput = list.querySelector('.edit-input');
-  if (editInput && document.activeElement !== editInput) {
+  if (editInput && document.activeElement === document.body) {
     editInput.focus();
   }
 
