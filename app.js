@@ -2,8 +2,9 @@
 // 授業用の出発点です。わざとシンプルに作ってあります。
 // 改善は GitHub の Issue を1つずつ担当して進めてください。
 
-let tasks = [];
-let nextId = 1;
+const savedTasks = JSON.parse(localStorage.getItem('tasks'));
+let tasks = Array.isArray(savedTasks) ? savedTasks : [];
+let nextId = tasks.length > 0 ? Math.max(...tasks.map((t) => t.id)) + 1 : 1;
 
 // 編集中のタスクのIDと、入力途中の文字（編集中でなければ null）
 let editingId = null;
@@ -26,6 +27,7 @@ form.addEventListener('submit', (event) => {
 });
 
 function render() {
+  localStorage.setItem('tasks', JSON.stringify(tasks));
   list.innerHTML = '';
 
   tasks.forEach((task) => {
