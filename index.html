@@ -18,6 +18,12 @@
 
     <p id="count" class="count">タスク：0件 ／ 完了：0件</p>
 
+    <div class="filters" role="group" aria-label="タスクの表示フィルタ">
+      <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">すべて</button>
+      <button class="filter-button" type="button" data-filter="active" aria-pressed="false">未完了</button>
+      <button class="filter-button" type="button" data-filter="completed" aria-pressed="false">完了済み</button>
+    </div>
+
     <ul id="task-list" class="task-list"></ul>
 
     <p class="note">※ このアプリは授業用の出発点です。改善案は GitHub の Issue を見てください。</p>
